@@ -18,3 +18,4 @@ export * from './textWithImage';
 export * from './threeSimpleImages';
 export * from './threeTitledImages';
 export * from './titledImagesList';
+export * from './instagramPostsPanel';

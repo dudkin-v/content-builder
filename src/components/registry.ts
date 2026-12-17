@@ -18,6 +18,7 @@ import { titledImagesList } from './titledImagesList';
 import { scrollingGallery } from './scrollingGallery';
 import { defaultProductsCarousel } from './defaultProductsCarousel';
 import { customProductsCarousel } from './customProductsCarousel';
+import { instagramPostsPanel } from './instagramPostsPanel';
 
 export const COMPONENTS_REGISTRY: Record<string, CBField<any, any>> = {
     Advantages: shared.static,
@@ -39,4 +40,5 @@ export const COMPONENTS_REGISTRY: Record<string, CBField<any, any>> = {
     [titledImagesList.name]: titledImagesList,
     [defaultProductsCarousel.name]: defaultProductsCarousel,
     [customProductsCarousel.name]: customProductsCarousel,
+    [instagramPostsPanel.name]: instagramPostsPanel,
 };
